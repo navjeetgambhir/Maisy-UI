@@ -1,0 +1,1694 @@
+[
+  {
+    "patient_id": "PAT_001",
+    "patient_name": "Thomas Williams",
+    "scenario_tag": "CRITICAL CLINICAL",
+    "sensor_data": {
+      "hr_bpm": 80,
+      "age": 83,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 45,
+      "weight_kg": 58.5,
+      "weight_stable": true,
+      "body_temp_c": 37,
+      "room_temp_c": 22,
+      "humidity_percent": 45,
+      "immobility_duration_hours": 1.2
+    },
+    "history": [
+      {
+        "timestamp": "15:34:12",
+        "action": "NORMALIZE_HR",
+        "details": "Administered Meds, HR Stabilized"
+      },
+      {
+        "timestamp": "15:34:08",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "15:33:58",
+        "action": "NORMALIZE_ENV",
+        "details": "Room Temperature Stabilized to 22C"
+      },
+      {
+        "timestamp": "15:33:55",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "15:32:22",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "15:32:18",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "15:32:08",
+        "action": "LOWER_BED",
+        "details": "Lowered Bed to 45cm, Rails Up"
+      },
+      {
+        "timestamp": "15:31:57",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "15:31:56",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "15:31:50",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "14:55:36",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "14:55:33",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "14:55:28",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "14:55:20",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "22:06:46",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:47:50",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:47:47",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:47:44",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:47:38",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:47:35",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:47:27",
+        "action": "NORMALIZE_ENV",
+        "details": "Room Temperature Stabilized to 22C"
+      },
+      {
+        "timestamp": "18:47:25",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:47:22",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:47:11",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:45:13",
+        "action": "TREAT_INFECTION",
+        "details": "Antipyretics Administered, Fever Reduced"
+      },
+      {
+        "timestamp": "18:45:05",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:44:57",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:44:53",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:44:53",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:44:46",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:44:39",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:44:39",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:44:38",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:44:38",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:44:33",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:44:29",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:44:23",
+        "action": "NORMALIZE_HR",
+        "details": "Administered Meds, HR Stabilized"
+      },
+      {
+        "timestamp": "18:44:20",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:44:07",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      }
+    ]
+  },
+  {
+    "patient_id": "PAT_002",
+    "patient_name": "Joseph Brown",
+    "scenario_tag": "LOW PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 80,
+      "age": 93,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 45,
+      "weight_kg": 86.8,
+      "weight_stable": true,
+      "body_temp_c": 37,
+      "room_temp_c": 22,
+      "humidity_percent": 45,
+      "immobility_duration_hours": 1.3
+    },
+    "history": [
+      {
+        "timestamp": "16:04:47",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:04:38",
+        "action": "LOWER_BED",
+        "details": "Lowered Bed to 45cm, Rails Up"
+      },
+      {
+        "timestamp": "16:04:29",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:04:24",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:04:20",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:04:20",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:04:20",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:04:20",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:04:14",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:04:04",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:04:00",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:03:54",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:03:51",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:03:41",
+        "action": "NORMALIZE_ENV",
+        "details": "Room Temperature Stabilized to 22C"
+      },
+      {
+        "timestamp": "16:03:25",
+        "action": "NORMALIZE_HR",
+        "details": "Administered Meds, HR Stabilized"
+      },
+      {
+        "timestamp": "16:02:46",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:02:36",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:02:24",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:02:09",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:02:04",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "16:01:57",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      }
+    ]
+  },
+  {
+    "patient_id": "PAT_003",
+    "patient_name": "Michael Hernandez",
+    "scenario_tag": "SILENT MONITOR",
+    "sensor_data": {
+      "hr_bpm": 80,
+      "age": 70,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 46.7,
+      "weight_kg": 67.6,
+      "weight_stable": true,
+      "body_temp_c": 37.0,
+      "room_temp_c": 22.0,
+      "humidity_percent": 45.0,
+      "immobility_duration_hours": 0.7
+    },
+    "history": [
+      {
+        "timestamp": "09:16:12",
+        "action": "NORMALIZE_ENV",
+        "details": "Room Temperature Stabilized to 22C"
+      },
+      {
+        "timestamp": "21:45:45",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:45:41",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:45:38",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:45:34",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:45:29",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:45:29",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      }
+    ]
+  },
+  {
+    "patient_id": "PAT_004",
+    "patient_name": "Thomas Miller",
+    "scenario_tag": "HIGH PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 77,
+      "age": 67,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 42.6,
+      "weight_kg": 51.2,
+      "weight_stable": true,
+      "body_temp_c": 36.6,
+      "room_temp_c": 23.0,
+      "humidity_percent": 40.3,
+      "immobility_duration_hours": 2.1
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_005",
+    "patient_name": "Linda Hernandez",
+    "scenario_tag": "MEDIUM PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 72,
+      "age": 91,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 47.3,
+      "weight_kg": 56.0,
+      "weight_stable": true,
+      "body_temp_c": 36.5,
+      "room_temp_c": 21.2,
+      "humidity_percent": 45.1,
+      "immobility_duration_hours": 1.9
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_006",
+    "patient_name": "Susan Davis",
+    "scenario_tag": "SILENT MONITOR",
+    "sensor_data": {
+      "hr_bpm": 75,
+      "age": 91,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 46.3,
+      "weight_kg": 96.6,
+      "weight_stable": true,
+      "body_temp_c": 36.6,
+      "room_temp_c": 22.5,
+      "humidity_percent": 41.5,
+      "immobility_duration_hours": 0.3
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_007",
+    "patient_name": "Robert Jackson",
+    "scenario_tag": "CRITICAL PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 66,
+      "age": 71,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 47.4,
+      "weight_kg": 59.6,
+      "weight_stable": true,
+      "body_temp_c": 36.5,
+      "room_temp_c": 21.2,
+      "humidity_percent": 42.1,
+      "immobility_duration_hours": 2.7
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_008",
+    "patient_name": "Thomas Martinez",
+    "scenario_tag": "LOW PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 64,
+      "age": 74,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 48.3,
+      "weight_kg": 63.5,
+      "weight_stable": true,
+      "body_temp_c": 37.1,
+      "room_temp_c": 21.2,
+      "humidity_percent": 49.0,
+      "immobility_duration_hours": 1.2
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_009",
+    "patient_name": "Elizabeth Brown",
+    "scenario_tag": "CRITICAL PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 69,
+      "age": 93,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 47.7,
+      "weight_kg": 90.0,
+      "weight_stable": true,
+      "body_temp_c": 37.1,
+      "room_temp_c": 22.7,
+      "humidity_percent": 44.6,
+      "immobility_duration_hours": 3.7
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_010",
+    "patient_name": "Jessica Garcia",
+    "scenario_tag": "MEDIUM PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 62,
+      "age": 66,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 46.4,
+      "weight_kg": 63.0,
+      "weight_stable": true,
+      "body_temp_c": 37.2,
+      "room_temp_c": 22.1,
+      "humidity_percent": 41.3,
+      "immobility_duration_hours": 1.7
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_011",
+    "patient_name": "Linda Moore",
+    "scenario_tag": "MEDIUM PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 69,
+      "age": 87,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 42.0,
+      "weight_kg": 75.9,
+      "weight_stable": true,
+      "body_temp_c": 37.1,
+      "room_temp_c": 21.2,
+      "humidity_percent": 43.8,
+      "immobility_duration_hours": 1.5
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_012",
+    "patient_name": "Thomas Williams",
+    "scenario_tag": "MEDIUM PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 78,
+      "age": 67,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 48.6,
+      "weight_kg": 74.2,
+      "weight_stable": true,
+      "body_temp_c": 36.6,
+      "room_temp_c": 21.5,
+      "humidity_percent": 46.6,
+      "immobility_duration_hours": 1.9
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_013",
+    "patient_name": "Thomas Jones",
+    "scenario_tag": "LOW PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 79,
+      "age": 90,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 42.3,
+      "weight_kg": 56.1,
+      "weight_stable": true,
+      "body_temp_c": 36.8,
+      "room_temp_c": 21.8,
+      "humidity_percent": 46.4,
+      "immobility_duration_hours": 1.2
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_014",
+    "patient_name": "James Smith",
+    "scenario_tag": "CRITICAL PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 72,
+      "age": 93,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 46.4,
+      "weight_kg": 51.2,
+      "weight_stable": true,
+      "body_temp_c": 37.0,
+      "room_temp_c": 22.5,
+      "humidity_percent": 44.0,
+      "immobility_duration_hours": 3.7
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_015",
+    "patient_name": "William Gonzalez",
+    "scenario_tag": "HIGH PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 64,
+      "age": 69,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 45.1,
+      "weight_kg": 80.2,
+      "weight_stable": true,
+      "body_temp_c": 36.6,
+      "room_temp_c": 22.2,
+      "humidity_percent": 49.2,
+      "immobility_duration_hours": 2.2
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_016",
+    "patient_name": "John Rodriguez",
+    "scenario_tag": "CRITICAL PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 130,
+      "age": 95,
+      "motion_activity": "High",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 45.0,
+      "weight_kg": 65.7,
+      "weight_stable": true,
+      "body_temp_c": 37,
+      "room_temp_c": 22,
+      "humidity_percent": 45,
+      "immobility_duration_hours": 3.9
+    },
+    "history": [
+      {
+        "timestamp": "21:44:37",
+        "action": "LOWER_BED",
+        "details": "Lowered Bed to 45cm, Rails Up"
+      },
+      {
+        "timestamp": "21:44:35",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:43:47",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:42:49",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:42:34",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:39:47",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:39:25",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:38:58",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:37:37",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:37:36",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:37:20",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:37:12",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:31:00",
+        "action": "NORMALIZE_ENV",
+        "details": "Room Temperature Stabilized to 22C"
+      },
+      {
+        "timestamp": "21:30:28",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:30:23",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:30:21",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:30:20",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:30:17",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:30:12",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:30:11",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:30:08",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:30:07",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:29:58",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:29:58",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:29:58",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:29:57",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:29:57",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:29:57",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:29:57",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:29:57",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:29:57",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "21:29:43",
+        "action": "LOWER_BED",
+        "details": "Lowered Bed to 45cm, Rails Up"
+      },
+      {
+        "timestamp": "21:29:08",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      }
+    ]
+  },
+  {
+    "patient_id": "PAT_017",
+    "patient_name": "Jennifer Williams",
+    "scenario_tag": "ENVIRONMENTAL",
+    "sensor_data": {
+      "hr_bpm": 150,
+      "age": 80,
+      "motion_activity": "High",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 45,
+      "weight_kg": 76.5,
+      "weight_stable": true,
+      "body_temp_c": 42,
+      "room_temp_c": 35,
+      "humidity_percent": 70,
+      "immobility_duration_hours": 0.1
+    },
+    "history": [
+      {
+        "timestamp": "18:59:59",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:59:55",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:59:44",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:59:40",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:59:32",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:58:43",
+        "action": "NORMALIZE_ENV",
+        "details": "Room Temperature Stabilized to 22C"
+      },
+      {
+        "timestamp": "18:58:41",
+        "action": "LOWER_BED",
+        "details": "Lowered Bed to 45cm, Rails Up"
+      },
+      {
+        "timestamp": "18:58:37",
+        "action": "NORMALIZE_HR",
+        "details": "Administered Meds, HR Stabilized"
+      },
+      {
+        "timestamp": "18:58:27",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:58:20",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      }
+    ]
+  },
+  {
+    "patient_id": "PAT_018",
+    "patient_name": "Jennifer Wilson",
+    "scenario_tag": "LOW PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 80,
+      "age": 80,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 45.0,
+      "weight_kg": 64.6,
+      "weight_stable": true,
+      "body_temp_c": 36.8,
+      "room_temp_c": 21.4,
+      "humidity_percent": 41.2,
+      "immobility_duration_hours": 1.2
+    },
+    "history": [
+      {
+        "timestamp": "14:16:47",
+        "action": "LOWER_BED",
+        "details": "Lowered Bed to 45cm, Rails Up"
+      },
+      {
+        "timestamp": "14:16:30",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "14:16:26",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "14:15:20",
+        "action": "NORMALIZE_HR",
+        "details": "Administered Meds, HR Stabilized"
+      }
+    ]
+  },
+  {
+    "patient_id": "PAT_019",
+    "patient_name": "Jessica Martin",
+    "scenario_tag": "SILENT MONITOR",
+    "sensor_data": {
+      "hr_bpm": 80,
+      "age": 95,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 45,
+      "weight_kg": 83.5,
+      "weight_stable": true,
+      "body_temp_c": 37.0,
+      "room_temp_c": 22.0,
+      "humidity_percent": 45.0,
+      "immobility_duration_hours": 0.4
+    },
+    "history": [
+      {
+        "timestamp": "15:18:42",
+        "action": "NORMALIZE_ENV",
+        "details": "Room Temperature Stabilized to 22C"
+      },
+      {
+        "timestamp": "15:17:41",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "15:17:14",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "15:16:55",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "15:16:34",
+        "action": "LOWER_BED",
+        "details": "Lowered Bed to 45cm, Rails Up"
+      },
+      {
+        "timestamp": "15:15:42",
+        "action": "NORMALIZE_HR",
+        "details": "Administered Meds, HR Stabilized"
+      }
+    ]
+  },
+  {
+    "patient_id": "PAT_020",
+    "patient_name": "David Jones",
+    "scenario_tag": "LOW PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 90,
+      "age": 69,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 45.0,
+      "weight_kg": 60.9,
+      "weight_stable": true,
+      "body_temp_c": 36.9,
+      "room_temp_c": 21.4,
+      "humidity_percent": 49.9,
+      "immobility_duration_hours": 1.2
+    },
+    "history": [
+      {
+        "timestamp": "18:27:05",
+        "action": "LOWER_BED",
+        "details": "Lowered Bed to 45cm, Rails Up"
+      }
+    ]
+  },
+  {
+    "patient_id": "PAT_021",
+    "patient_name": "James Wilson",
+    "scenario_tag": "ENVIRONMENTAL WARNING",
+    "sensor_data": {
+      "hr_bpm": 150,
+      "age": 72,
+      "motion_activity": "High",
+      "posture": "Lying",
+      "rail_state": "Down",
+      "bed_height_cm": 42.3,
+      "weight_kg": 90.1,
+      "weight_stable": true,
+      "body_temp_c": 37.0,
+      "room_temp_c": 35.5,
+      "humidity_percent": 44.8,
+      "immobility_duration_hours": 0.8
+    },
+    "history": [
+      {
+        "timestamp": "18:35:27",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:35:13",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:35:04",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, room_temp_c, humidity_percent, rail_state"
+      }
+    ]
+  },
+  {
+    "patient_id": "PAT_022",
+    "patient_name": "John Rodriguez",
+    "scenario_tag": "HIGH PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 80,
+      "age": 84,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 49.1,
+      "weight_kg": 78.2,
+      "weight_stable": true,
+      "body_temp_c": 37.0,
+      "room_temp_c": 22.0,
+      "humidity_percent": 45.0,
+      "immobility_duration_hours": 2.0
+    },
+    "history": [
+      {
+        "timestamp": "19:05:24",
+        "action": "NORMALIZE_ENV",
+        "details": "Room Temperature Stabilized to 22C"
+      },
+      {
+        "timestamp": "19:05:02",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "19:04:43",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "19:04:34",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "19:04:08",
+        "action": "NORMALIZE_HR",
+        "details": "Administered Meds, HR Stabilized"
+      },
+      {
+        "timestamp": "19:03:19",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      }
+    ]
+  },
+  {
+    "patient_id": "PAT_023",
+    "patient_name": "Linda Davis",
+    "scenario_tag": "CRITICAL PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 116,
+      "age": 78,
+      "motion_activity": "High",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 43.9,
+      "weight_kg": 66.5,
+      "weight_stable": true,
+      "body_temp_c": 37.2,
+      "room_temp_c": 22.6,
+      "humidity_percent": 46.4,
+      "immobility_duration_hours": 2.6
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_024",
+    "patient_name": "Patricia Williams",
+    "scenario_tag": "HIGH PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 119,
+      "age": 84,
+      "motion_activity": "High",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 48.6,
+      "weight_kg": 51.7,
+      "weight_stable": true,
+      "body_temp_c": 37.1,
+      "room_temp_c": 21.8,
+      "humidity_percent": 43.5,
+      "immobility_duration_hours": 2.1
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_025",
+    "patient_name": "James Gonzalez",
+    "scenario_tag": "MEDIUM PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 122,
+      "age": 76,
+      "motion_activity": "High",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 43.7,
+      "weight_kg": 69.4,
+      "weight_stable": true,
+      "body_temp_c": 36.7,
+      "room_temp_c": 22.6,
+      "humidity_percent": 44.0,
+      "immobility_duration_hours": 1.6
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_026",
+    "patient_name": "Susan Williams",
+    "scenario_tag": "CRITICAL PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 97,
+      "age": 69,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 46.6,
+      "weight_kg": 88.2,
+      "weight_stable": true,
+      "body_temp_c": 36.7,
+      "room_temp_c": 21.3,
+      "humidity_percent": 41.2,
+      "immobility_duration_hours": 3.8
+    },
+    "history": [
+      {
+        "timestamp": "09:19:35",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "09:19:33",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "09:19:32",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, body_temp_c, motion_activity, room_temp_c, humidity_percent, rail_state"
+      }
+    ]
+  },
+  {
+    "patient_id": "PAT_027",
+    "patient_name": "Richard Martinez",
+    "scenario_tag": "CRITICAL CLINICAL",
+    "sensor_data": {
+      "hr_bpm": 122,
+      "age": 94,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 46.1,
+      "weight_kg": 71.2,
+      "weight_stable": true,
+      "body_temp_c": 37.2,
+      "room_temp_c": 21.2,
+      "humidity_percent": 45.4,
+      "immobility_duration_hours": 1.7
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_028",
+    "patient_name": "John Anderson",
+    "scenario_tag": "CRITICAL CLINICAL",
+    "sensor_data": {
+      "hr_bpm": 111,
+      "age": 68,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 47.9,
+      "weight_kg": 88.0,
+      "weight_stable": true,
+      "body_temp_c": 37.1,
+      "room_temp_c": 22.3,
+      "humidity_percent": 43.3,
+      "immobility_duration_hours": 1.5
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_029",
+    "patient_name": "Thomas Martinez",
+    "scenario_tag": "CRITICAL CLINICAL",
+    "sensor_data": {
+      "hr_bpm": 130,
+      "age": 70,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 48.6,
+      "weight_kg": 75.6,
+      "weight_stable": true,
+      "body_temp_c": 37.2,
+      "room_temp_c": 22.2,
+      "humidity_percent": 50.0,
+      "immobility_duration_hours": 3.0
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_030",
+    "patient_name": "David Jackson",
+    "scenario_tag": "CRITICAL CLINICAL",
+    "sensor_data": {
+      "hr_bpm": 118,
+      "age": 76,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 43.8,
+      "weight_kg": 56.3,
+      "weight_stable": true,
+      "body_temp_c": 36.8,
+      "room_temp_c": 21.4,
+      "humidity_percent": 47.9,
+      "immobility_duration_hours": 3.2
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_031",
+    "patient_name": "John Moore",
+    "scenario_tag": "INFECTION RISK",
+    "sensor_data": {
+      "hr_bpm": 80,
+      "age": 68,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 49.9,
+      "weight_kg": 55.7,
+      "weight_stable": true,
+      "body_temp_c": 38.2,
+      "room_temp_c": 22.4,
+      "humidity_percent": 43.5,
+      "immobility_duration_hours": 3.1
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_032",
+    "patient_name": "Patricia Taylor",
+    "scenario_tag": "INFECTION RISK",
+    "sensor_data": {
+      "hr_bpm": 69,
+      "age": 77,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 40.6,
+      "weight_kg": 99.0,
+      "weight_stable": true,
+      "body_temp_c": 39.2,
+      "room_temp_c": 22.5,
+      "humidity_percent": 49.5,
+      "immobility_duration_hours": 0.5
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_033",
+    "patient_name": "Patricia Garcia",
+    "scenario_tag": "INFECTION RISK",
+    "sensor_data": {
+      "hr_bpm": 61,
+      "age": 68,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 45.0,
+      "weight_kg": 54.9,
+      "weight_stable": true,
+      "body_temp_c": 39.5,
+      "room_temp_c": 22.1,
+      "humidity_percent": 41.0,
+      "immobility_duration_hours": 3.7
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_034",
+    "patient_name": "Susan Moore",
+    "scenario_tag": "INFECTION RISK",
+    "sensor_data": {
+      "hr_bpm": 75,
+      "age": 69,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 40.3,
+      "weight_kg": 73.8,
+      "weight_stable": true,
+      "body_temp_c": 39.0,
+      "room_temp_c": 22.9,
+      "humidity_percent": 41.8,
+      "immobility_duration_hours": 3.7
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_035",
+    "patient_name": "James Taylor",
+    "scenario_tag": "INFECTION RISK",
+    "sensor_data": {
+      "hr_bpm": 65,
+      "age": 72,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 47.2,
+      "weight_kg": 81.5,
+      "weight_stable": true,
+      "body_temp_c": 38.1,
+      "room_temp_c": 21.5,
+      "humidity_percent": 47.1,
+      "immobility_duration_hours": 1.7
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_036",
+    "patient_name": "Karen Davis",
+    "scenario_tag": "LOW PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 80,
+      "age": 93,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 44.9,
+      "weight_kg": 60.4,
+      "weight_stable": true,
+      "body_temp_c": 37.0,
+      "room_temp_c": 22,
+      "humidity_percent": 45,
+      "immobility_duration_hours": 1.2
+    },
+    "history": [
+      {
+        "timestamp": "18:41:15",
+        "action": "NORMALIZE_HR",
+        "details": "Administered Meds, HR Stabilized"
+      },
+      {
+        "timestamp": "18:40:56",
+        "action": "MANUAL_OVERRIDE",
+        "details": "Updated hr_bpm, weight_kg, posture, bed_height_cm, room_temp_c, humidity_percent, rail_state"
+      },
+      {
+        "timestamp": "18:40:50",
+        "action": "ADJUST_ENV",
+        "details": "Room Cooled to 22C, Humidity Normalized"
+      }
+    ]
+  },
+  {
+    "patient_id": "PAT_037",
+    "patient_name": "Charles Jackson",
+    "scenario_tag": "ENVIRONMENTAL",
+    "sensor_data": {
+      "hr_bpm": 65,
+      "age": 81,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 41.3,
+      "weight_kg": 88.5,
+      "weight_stable": true,
+      "body_temp_c": 38.2,
+      "room_temp_c": 30.9,
+      "humidity_percent": 78.3,
+      "immobility_duration_hours": 0.9
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_038",
+    "patient_name": "Richard Martinez",
+    "scenario_tag": "ENVIRONMENTAL",
+    "sensor_data": {
+      "hr_bpm": 75,
+      "age": 92,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 47.2,
+      "weight_kg": 67.2,
+      "weight_stable": true,
+      "body_temp_c": 37.8,
+      "room_temp_c": 29.8,
+      "humidity_percent": 70.6,
+      "immobility_duration_hours": 0.9
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_039",
+    "patient_name": "William Jackson",
+    "scenario_tag": "ENVIRONMENTAL",
+    "sensor_data": {
+      "hr_bpm": 77,
+      "age": 86,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 48.6,
+      "weight_kg": 68.5,
+      "weight_stable": true,
+      "body_temp_c": 37.9,
+      "room_temp_c": 28.6,
+      "humidity_percent": 85.8,
+      "immobility_duration_hours": 1.2
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_040",
+    "patient_name": "Thomas Brown",
+    "scenario_tag": "ENVIRONMENTAL",
+    "sensor_data": {
+      "hr_bpm": 74,
+      "age": 77,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 48.3,
+      "weight_kg": 86.4,
+      "weight_stable": true,
+      "body_temp_c": 37.9,
+      "room_temp_c": 30.5,
+      "humidity_percent": 89.0,
+      "immobility_duration_hours": 2.2
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_041",
+    "patient_name": "Robert Moore",
+    "scenario_tag": "ENVIRONMENTAL WARNING",
+    "sensor_data": {
+      "hr_bpm": 73,
+      "age": 69,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 49.0,
+      "weight_kg": 61.2,
+      "weight_stable": true,
+      "body_temp_c": 36.9,
+      "room_temp_c": 22.8,
+      "humidity_percent": 94.1,
+      "immobility_duration_hours": 4.6
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_042",
+    "patient_name": "Elizabeth Johnson",
+    "scenario_tag": "ENVIRONMENTAL WARNING",
+    "sensor_data": {
+      "hr_bpm": 67,
+      "age": 93,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 41.8,
+      "weight_kg": 70.0,
+      "weight_stable": true,
+      "body_temp_c": 36.6,
+      "room_temp_c": 21.3,
+      "humidity_percent": 86.1,
+      "immobility_duration_hours": 2.8
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_043",
+    "patient_name": "Joseph Johnson",
+    "scenario_tag": "ENVIRONMENTAL WARNING",
+    "sensor_data": {
+      "hr_bpm": 75,
+      "age": 83,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 44.2,
+      "weight_kg": 71.0,
+      "weight_stable": true,
+      "body_temp_c": 36.7,
+      "room_temp_c": 22.2,
+      "humidity_percent": 92.9,
+      "immobility_duration_hours": 4.4
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_044",
+    "patient_name": "John Wilson",
+    "scenario_tag": "ENVIRONMENTAL WARNING",
+    "sensor_data": {
+      "hr_bpm": 62,
+      "age": 67,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 41.9,
+      "weight_kg": 81.0,
+      "weight_stable": true,
+      "body_temp_c": 36.6,
+      "room_temp_c": 22.9,
+      "humidity_percent": 78.3,
+      "immobility_duration_hours": 5.8
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_045",
+    "patient_name": "Joseph Johnson",
+    "scenario_tag": "ENVIRONMENTAL WARNING",
+    "sensor_data": {
+      "hr_bpm": 70,
+      "age": 82,
+      "motion_activity": "None",
+      "posture": "Lying",
+      "rail_state": "Up",
+      "bed_height_cm": 40.8,
+      "weight_kg": 84.0,
+      "weight_stable": true,
+      "body_temp_c": 37.1,
+      "room_temp_c": 21.5,
+      "humidity_percent": 92.9,
+      "immobility_duration_hours": 4.6
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_046",
+    "patient_name": "Linda Anderson",
+    "scenario_tag": "MONITORING EDGE SITTING",
+    "sensor_data": {
+      "hr_bpm": 79,
+      "age": 76,
+      "motion_activity": "None",
+      "posture": "EdgeSitting",
+      "rail_state": "Down",
+      "bed_height_cm": 40.6,
+      "weight_kg": 87.3,
+      "weight_stable": true,
+      "body_temp_c": 37.1,
+      "room_temp_c": 21.8,
+      "humidity_percent": 42.2,
+      "immobility_duration_hours": 0.6
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_047",
+    "patient_name": "Jennifer Gonzalez",
+    "scenario_tag": "CRITICAL PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 74,
+      "age": 87,
+      "motion_activity": "None",
+      "posture": "EdgeSitting",
+      "rail_state": "Down",
+      "bed_height_cm": 39.8,
+      "weight_kg": 87.2,
+      "weight_stable": true,
+      "body_temp_c": 36.6,
+      "room_temp_c": 22.7,
+      "humidity_percent": 46.2,
+      "immobility_duration_hours": 3.8
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_048",
+    "patient_name": "Barbara Jones",
+    "scenario_tag": "HIGH PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 61,
+      "age": 81,
+      "motion_activity": "None",
+      "posture": "EdgeSitting",
+      "rail_state": "Down",
+      "bed_height_cm": 41.4,
+      "weight_kg": 86.5,
+      "weight_stable": true,
+      "body_temp_c": 36.8,
+      "room_temp_c": 22.3,
+      "humidity_percent": 42.6,
+      "immobility_duration_hours": 2.3
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_049",
+    "patient_name": "Karen Williams",
+    "scenario_tag": "CRITICAL PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 70,
+      "age": 70,
+      "motion_activity": "None",
+      "posture": "EdgeSitting",
+      "rail_state": "Down",
+      "bed_height_cm": 47.7,
+      "weight_kg": 85.0,
+      "weight_stable": true,
+      "body_temp_c": 37.1,
+      "room_temp_c": 22.7,
+      "humidity_percent": 47.9,
+      "immobility_duration_hours": 2.7
+    },
+    "history": []
+  },
+  {
+    "patient_id": "PAT_050",
+    "patient_name": "Susan Smith",
+    "scenario_tag": "CRITICAL PRESSURE RISK",
+    "sensor_data": {
+      "hr_bpm": 71,
+      "age": 88,
+      "motion_activity": "None",
+      "posture": "EdgeSitting",
+      "rail_state": "Down",
+      "bed_height_cm": 41.2,
+      "weight_kg": 80.1,
+      "weight_stable": true,
+      "body_temp_c": 36.7,
+      "room_temp_c": 22.7,
+      "humidity_percent": 42.2,
+      "immobility_duration_hours": 3.7
+    },
+    "history": []
+  }
+]

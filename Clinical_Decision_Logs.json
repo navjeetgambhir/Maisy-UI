@@ -1,0 +1,930 @@
+[
+  {
+    "patient_id": "PAT_001",
+    "scenario": "MONITORING EDGE SITTING",
+    "input_summary": {
+      "HR": 80,
+      "Pose": "EdgeSitting",
+      "BedH": 60
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "MONITORING_EDGE_SITTING",
+      "confidence_score": 0.9,
+      "logic_chain": {
+        "primary_trigger": "Pose_EdgeSit",
+        "confirmatory_signal": "Bed_Height_Safe",
+        "context_modifier": "Weight_Stable"
+      },
+      "human_readable_message": "Optical confirms sitting position. Bed height is safe. Monitoring."
+    }
+  },
+  {
+    "patient_id": "PAT_002",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 76,
+      "Pose": "Lying",
+      "BedH": 42.6
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_003",
+    "scenario": "ENVIRONMENTAL",
+    "input_summary": {
+      "HR": 80,
+      "Pose": "Lying",
+      "BedH": 46.7
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "ENVIRONMENTAL_ALERT",
+      "confidence_score": 0.88,
+      "logic_chain": {
+        "primary_trigger": "High_Body_Temp",
+        "confirmatory_signal": "Room_Temp_High",
+        "context_modifier": "Heat_stress_correlation"
+      },
+      "human_readable_message": "Patient hyperthermia correlates with high ambient temperature/humidity. Adjust AC."
+    }
+  },
+  {
+    "patient_id": "PAT_004",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 77,
+      "Pose": "Lying",
+      "BedH": 42.6
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_005",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 72,
+      "Pose": "Lying",
+      "BedH": 47.3
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_006",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 75,
+      "Pose": "Lying",
+      "BedH": 46.3
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_007",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 66,
+      "Pose": "Lying",
+      "BedH": 47.4
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_008",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 64,
+      "Pose": "Lying",
+      "BedH": 48.3
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_009",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 69,
+      "Pose": "Lying",
+      "BedH": 47.7
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_010",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 62,
+      "Pose": "Lying",
+      "BedH": 46.4
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_011",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 69,
+      "Pose": "Lying",
+      "BedH": 42.0
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_012",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 78,
+      "Pose": "Lying",
+      "BedH": 48.6
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_013",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 79,
+      "Pose": "Lying",
+      "BedH": 42.3
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_014",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 72,
+      "Pose": "Lying",
+      "BedH": 46.4
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_015",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 64,
+      "Pose": "Lying",
+      "BedH": 45.1
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_016",
+    "scenario": "WARNING",
+    "input_summary": {
+      "HR": 130,
+      "Pose": "Lying",
+      "BedH": 45.0
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "WARNING",
+      "confidence_score": 0.8,
+      "logic_chain": {
+        "primary_trigger": "High_HR",
+        "confirmatory_signal": "Motion_High",
+        "context_modifier": "Exertion_Match"
+      },
+      "human_readable_message": "HR elevation correlates with physical activity. Check patient comfort."
+    }
+  },
+  {
+    "patient_id": "PAT_017",
+    "scenario": "ENVIRONMENTAL",
+    "input_summary": {
+      "HR": 150,
+      "Pose": "Lying",
+      "BedH": 45
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "ENVIRONMENTAL_ALERT",
+      "confidence_score": 0.88,
+      "logic_chain": {
+        "primary_trigger": "High_Body_Temp",
+        "confirmatory_signal": "Room_Temp_High",
+        "context_modifier": "Heat_stress_correlation"
+      },
+      "human_readable_message": "Patient hyperthermia correlates with high ambient temperature/humidity. Adjust AC."
+    }
+  },
+  {
+    "patient_id": "PAT_018",
+    "scenario": "PREVENTATIVE",
+    "input_summary": {
+      "HR": 80,
+      "Pose": "Lying",
+      "BedH": 45.0
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_019",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 80,
+      "Pose": "Lying",
+      "BedH": 45
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_020",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 90,
+      "Pose": "Lying",
+      "BedH": 45.0
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_021",
+    "scenario": "ENVIRONMENTAL WARNING",
+    "input_summary": {
+      "HR": 150,
+      "Pose": "Lying",
+      "BedH": 42.3
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "ENVIRONMENTAL_WARNING",
+      "confidence_score": 0.75,
+      "logic_chain": {
+        "primary_trigger": "High_Room_Temp_or_Humidity",
+        "confirmatory_signal": "Body_Temp_Normal",
+        "context_modifier": "Preventative_Env_Check"
+      },
+      "human_readable_message": "Room conditions uncomfortable (Temp > 28C or Humidity > 70%). Risk of heat stress."
+    }
+  },
+  {
+    "patient_id": "PAT_022",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 80,
+      "Pose": "Lying",
+      "BedH": 49.1
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_023",
+    "scenario": "WARNING",
+    "input_summary": {
+      "HR": 116,
+      "Pose": "Lying",
+      "BedH": 43.9
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "WARNING",
+      "confidence_score": 0.8,
+      "logic_chain": {
+        "primary_trigger": "High_HR",
+        "confirmatory_signal": "Motion_High",
+        "context_modifier": "Exertion_Match"
+      },
+      "human_readable_message": "HR elevation correlates with physical activity. Check patient comfort."
+    }
+  },
+  {
+    "patient_id": "PAT_024",
+    "scenario": "WARNING",
+    "input_summary": {
+      "HR": 119,
+      "Pose": "Lying",
+      "BedH": 48.6
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "WARNING",
+      "confidence_score": 0.8,
+      "logic_chain": {
+        "primary_trigger": "High_HR",
+        "confirmatory_signal": "Motion_High",
+        "context_modifier": "Exertion_Match"
+      },
+      "human_readable_message": "HR elevation correlates with physical activity. Check patient comfort."
+    }
+  },
+  {
+    "patient_id": "PAT_025",
+    "scenario": "WARNING",
+    "input_summary": {
+      "HR": 122,
+      "Pose": "Lying",
+      "BedH": 43.7
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "WARNING",
+      "confidence_score": 0.8,
+      "logic_chain": {
+        "primary_trigger": "High_HR",
+        "confirmatory_signal": "Motion_High",
+        "context_modifier": "Exertion_Match"
+      },
+      "human_readable_message": "HR elevation correlates with physical activity. Check patient comfort."
+    }
+  },
+  {
+    "patient_id": "PAT_026",
+    "scenario": "CRITICAL CLINICAL",
+    "input_summary": {
+      "HR": 130,
+      "Pose": "Lying",
+      "BedH": 46.6
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "CRITICAL_CLINICAL_ALERT",
+      "confidence_score": 0.98,
+      "logic_chain": {
+        "primary_trigger": "High_HR_No_Motion",
+        "confirmatory_signal": "Motion_Low",
+        "context_modifier": "Vitals_Mismatch"
+      },
+      "human_readable_message": "Physiological mismatch: High HR with zero physical exertion suggests internal distress (Pain/Sepsis/Cardiac)."
+    }
+  },
+  {
+    "patient_id": "PAT_027",
+    "scenario": "CRITICAL CLINICAL",
+    "input_summary": {
+      "HR": 122,
+      "Pose": "Lying",
+      "BedH": 46.1
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "CRITICAL_CLINICAL_ALERT",
+      "confidence_score": 0.98,
+      "logic_chain": {
+        "primary_trigger": "High_HR_No_Motion",
+        "confirmatory_signal": "Motion_Low",
+        "context_modifier": "Vitals_Mismatch"
+      },
+      "human_readable_message": "Physiological mismatch: High HR with zero physical exertion suggests internal distress (Pain/Sepsis/Cardiac)."
+    }
+  },
+  {
+    "patient_id": "PAT_028",
+    "scenario": "CRITICAL CLINICAL",
+    "input_summary": {
+      "HR": 111,
+      "Pose": "Lying",
+      "BedH": 47.9
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "CRITICAL_CLINICAL_ALERT",
+      "confidence_score": 0.98,
+      "logic_chain": {
+        "primary_trigger": "High_HR_No_Motion",
+        "confirmatory_signal": "Motion_Low",
+        "context_modifier": "Vitals_Mismatch"
+      },
+      "human_readable_message": "Physiological mismatch: High HR with zero physical exertion suggests internal distress (Pain/Sepsis/Cardiac)."
+    }
+  },
+  {
+    "patient_id": "PAT_029",
+    "scenario": "CRITICAL CLINICAL",
+    "input_summary": {
+      "HR": 130,
+      "Pose": "Lying",
+      "BedH": 48.6
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "CRITICAL_CLINICAL_ALERT",
+      "confidence_score": 0.98,
+      "logic_chain": {
+        "primary_trigger": "High_HR_No_Motion",
+        "confirmatory_signal": "Motion_Low",
+        "context_modifier": "Vitals_Mismatch"
+      },
+      "human_readable_message": "Physiological mismatch: High HR with zero physical exertion suggests internal distress (Pain/Sepsis/Cardiac)."
+    }
+  },
+  {
+    "patient_id": "PAT_030",
+    "scenario": "CRITICAL CLINICAL",
+    "input_summary": {
+      "HR": 118,
+      "Pose": "Lying",
+      "BedH": 43.8
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "CRITICAL_CLINICAL_ALERT",
+      "confidence_score": 0.98,
+      "logic_chain": {
+        "primary_trigger": "High_HR_No_Motion",
+        "confirmatory_signal": "Motion_Low",
+        "context_modifier": "Vitals_Mismatch"
+      },
+      "human_readable_message": "Physiological mismatch: High HR with zero physical exertion suggests internal distress (Pain/Sepsis/Cardiac)."
+    }
+  },
+  {
+    "patient_id": "PAT_031",
+    "scenario": "INFECTION RISK",
+    "input_summary": {
+      "HR": 80,
+      "Pose": "Lying",
+      "BedH": 49.9
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "INFECTION_RISK",
+      "confidence_score": 0.92,
+      "logic_chain": {
+        "primary_trigger": "High_Body_Temp",
+        "confirmatory_signal": "Room_Temp_Normal",
+        "context_modifier": "Env_Check"
+      },
+      "human_readable_message": "Body temp (38.2C) is elevated despite comfortable room environment. Likely clinical fever."
+    }
+  },
+  {
+    "patient_id": "PAT_032",
+    "scenario": "INFECTION RISK",
+    "input_summary": {
+      "HR": 69,
+      "Pose": "Lying",
+      "BedH": 40.6
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "INFECTION_RISK",
+      "confidence_score": 0.92,
+      "logic_chain": {
+        "primary_trigger": "High_Body_Temp",
+        "confirmatory_signal": "Room_Temp_Normal",
+        "context_modifier": "Env_Check"
+      },
+      "human_readable_message": "Body temp (39.2C) is elevated despite comfortable room environment. Likely clinical fever."
+    }
+  },
+  {
+    "patient_id": "PAT_033",
+    "scenario": "INFECTION RISK",
+    "input_summary": {
+      "HR": 61,
+      "Pose": "Lying",
+      "BedH": 45.0
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "INFECTION_RISK",
+      "confidence_score": 0.92,
+      "logic_chain": {
+        "primary_trigger": "High_Body_Temp",
+        "confirmatory_signal": "Room_Temp_Normal",
+        "context_modifier": "Env_Check"
+      },
+      "human_readable_message": "Body temp (39.5C) is elevated despite comfortable room environment. Likely clinical fever."
+    }
+  },
+  {
+    "patient_id": "PAT_034",
+    "scenario": "INFECTION RISK",
+    "input_summary": {
+      "HR": 75,
+      "Pose": "Lying",
+      "BedH": 40.3
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "INFECTION_RISK",
+      "confidence_score": 0.92,
+      "logic_chain": {
+        "primary_trigger": "High_Body_Temp",
+        "confirmatory_signal": "Room_Temp_Normal",
+        "context_modifier": "Env_Check"
+      },
+      "human_readable_message": "Body temp (39.0C) is elevated despite comfortable room environment. Likely clinical fever."
+    }
+  },
+  {
+    "patient_id": "PAT_035",
+    "scenario": "INFECTION RISK",
+    "input_summary": {
+      "HR": 65,
+      "Pose": "Lying",
+      "BedH": 47.2
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "INFECTION_RISK",
+      "confidence_score": 0.92,
+      "logic_chain": {
+        "primary_trigger": "High_Body_Temp",
+        "confirmatory_signal": "Room_Temp_Normal",
+        "context_modifier": "Env_Check"
+      },
+      "human_readable_message": "Body temp (38.1C) is elevated despite comfortable room environment. Likely clinical fever."
+    }
+  },
+  {
+    "patient_id": "PAT_036",
+    "scenario": "SILENT MONITOR",
+    "input_summary": {
+      "HR": 80,
+      "Pose": "Lying",
+      "BedH": 44.9
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "SILENT_MONITOR",
+      "confidence_score": 0.9,
+      "logic_chain": {},
+      "human_readable_message": "Monitoring patient state. All vital signs normal."
+    }
+  },
+  {
+    "patient_id": "PAT_037",
+    "scenario": "ENVIRONMENTAL",
+    "input_summary": {
+      "HR": 65,
+      "Pose": "Lying",
+      "BedH": 41.3
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "ENVIRONMENTAL_ALERT",
+      "confidence_score": 0.88,
+      "logic_chain": {
+        "primary_trigger": "High_Body_Temp",
+        "confirmatory_signal": "Room_Temp_High",
+        "context_modifier": "Heat_stress_correlation"
+      },
+      "human_readable_message": "Patient hyperthermia correlates with high ambient temperature/humidity. Adjust AC."
+    }
+  },
+  {
+    "patient_id": "PAT_038",
+    "scenario": "ENVIRONMENTAL",
+    "input_summary": {
+      "HR": 75,
+      "Pose": "Lying",
+      "BedH": 47.2
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "ENVIRONMENTAL_ALERT",
+      "confidence_score": 0.88,
+      "logic_chain": {
+        "primary_trigger": "High_Body_Temp",
+        "confirmatory_signal": "Room_Temp_High",
+        "context_modifier": "Heat_stress_correlation"
+      },
+      "human_readable_message": "Patient hyperthermia correlates with high ambient temperature/humidity. Adjust AC."
+    }
+  },
+  {
+    "patient_id": "PAT_039",
+    "scenario": "ENVIRONMENTAL",
+    "input_summary": {
+      "HR": 77,
+      "Pose": "Lying",
+      "BedH": 48.6
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "ENVIRONMENTAL_ALERT",
+      "confidence_score": 0.88,
+      "logic_chain": {
+        "primary_trigger": "High_Body_Temp",
+        "confirmatory_signal": "Room_Temp_High",
+        "context_modifier": "Heat_stress_correlation"
+      },
+      "human_readable_message": "Patient hyperthermia correlates with high ambient temperature/humidity. Adjust AC."
+    }
+  },
+  {
+    "patient_id": "PAT_040",
+    "scenario": "ENVIRONMENTAL",
+    "input_summary": {
+      "HR": 74,
+      "Pose": "Lying",
+      "BedH": 48.3
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "ENVIRONMENTAL_ALERT",
+      "confidence_score": 0.88,
+      "logic_chain": {
+        "primary_trigger": "High_Body_Temp",
+        "confirmatory_signal": "Room_Temp_High",
+        "context_modifier": "Heat_stress_correlation"
+      },
+      "human_readable_message": "Patient hyperthermia correlates with high ambient temperature/humidity. Adjust AC."
+    }
+  },
+  {
+    "patient_id": "PAT_041",
+    "scenario": "ENVIRONMENTAL WARNING",
+    "input_summary": {
+      "HR": 73,
+      "Pose": "Lying",
+      "BedH": 49.0
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "ENVIRONMENTAL_WARNING",
+      "confidence_score": 0.75,
+      "logic_chain": {
+        "primary_trigger": "High_Room_Temp_or_Humidity",
+        "confirmatory_signal": "Body_Temp_Normal",
+        "context_modifier": "Preventative_Env_Check"
+      },
+      "human_readable_message": "Room conditions uncomfortable (Temp > 28C or Humidity > 70%). Risk of heat stress."
+    }
+  },
+  {
+    "patient_id": "PAT_042",
+    "scenario": "ENVIRONMENTAL WARNING",
+    "input_summary": {
+      "HR": 67,
+      "Pose": "Lying",
+      "BedH": 41.8
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "ENVIRONMENTAL_WARNING",
+      "confidence_score": 0.75,
+      "logic_chain": {
+        "primary_trigger": "High_Room_Temp_or_Humidity",
+        "confirmatory_signal": "Body_Temp_Normal",
+        "context_modifier": "Preventative_Env_Check"
+      },
+      "human_readable_message": "Room conditions uncomfortable (Temp > 28C or Humidity > 70%). Risk of heat stress."
+    }
+  },
+  {
+    "patient_id": "PAT_043",
+    "scenario": "ENVIRONMENTAL WARNING",
+    "input_summary": {
+      "HR": 75,
+      "Pose": "Lying",
+      "BedH": 44.2
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "ENVIRONMENTAL_WARNING",
+      "confidence_score": 0.75,
+      "logic_chain": {
+        "primary_trigger": "High_Room_Temp_or_Humidity",
+        "confirmatory_signal": "Body_Temp_Normal",
+        "context_modifier": "Preventative_Env_Check"
+      },
+      "human_readable_message": "Room conditions uncomfortable (Temp > 28C or Humidity > 70%). Risk of heat stress."
+    }
+  },
+  {
+    "patient_id": "PAT_044",
+    "scenario": "ENVIRONMENTAL WARNING",
+    "input_summary": {
+      "HR": 62,
+      "Pose": "Lying",
+      "BedH": 41.9
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "ENVIRONMENTAL_WARNING",
+      "confidence_score": 0.75,
+      "logic_chain": {
+        "primary_trigger": "High_Room_Temp_or_Humidity",
+        "confirmatory_signal": "Body_Temp_Normal",
+        "context_modifier": "Preventative_Env_Check"
+      },
+      "human_readable_message": "Room conditions uncomfortable (Temp > 28C or Humidity > 70%). Risk of heat stress."
+    }
+  },
+  {
+    "patient_id": "PAT_045",
+    "scenario": "ENVIRONMENTAL WARNING",
+    "input_summary": {
+      "HR": 70,
+      "Pose": "Lying",
+      "BedH": 40.8
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "ENVIRONMENTAL_WARNING",
+      "confidence_score": 0.75,
+      "logic_chain": {
+        "primary_trigger": "High_Room_Temp_or_Humidity",
+        "confirmatory_signal": "Body_Temp_Normal",
+        "context_modifier": "Preventative_Env_Check"
+      },
+      "human_readable_message": "Room conditions uncomfortable (Temp > 28C or Humidity > 70%). Risk of heat stress."
+    }
+  },
+  {
+    "patient_id": "PAT_046",
+    "scenario": "MONITORING EDGE SITTING",
+    "input_summary": {
+      "HR": 79,
+      "Pose": "EdgeSitting",
+      "BedH": 40.6
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "MONITORING_EDGE_SITTING",
+      "confidence_score": 0.9,
+      "logic_chain": {
+        "primary_trigger": "Pose_EdgeSit",
+        "confirmatory_signal": "Bed_Height_Safe",
+        "context_modifier": "Weight_Stable"
+      },
+      "human_readable_message": "Optical confirms sitting position. Bed height is safe. Monitoring."
+    }
+  },
+  {
+    "patient_id": "PAT_047",
+    "scenario": "MONITORING EDGE SITTING",
+    "input_summary": {
+      "HR": 74,
+      "Pose": "EdgeSitting",
+      "BedH": 39.8
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "MONITORING_EDGE_SITTING",
+      "confidence_score": 0.9,
+      "logic_chain": {
+        "primary_trigger": "Pose_EdgeSit",
+        "confirmatory_signal": "Bed_Height_Safe",
+        "context_modifier": "Weight_Stable"
+      },
+      "human_readable_message": "Optical confirms sitting position. Bed height is safe. Monitoring."
+    }
+  },
+  {
+    "patient_id": "PAT_048",
+    "scenario": "MONITORING EDGE SITTING",
+    "input_summary": {
+      "HR": 61,
+      "Pose": "EdgeSitting",
+      "BedH": 41.4
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "MONITORING_EDGE_SITTING",
+      "confidence_score": 0.9,
+      "logic_chain": {
+        "primary_trigger": "Pose_EdgeSit",
+        "confirmatory_signal": "Bed_Height_Safe",
+        "context_modifier": "Weight_Stable"
+      },
+      "human_readable_message": "Optical confirms sitting position. Bed height is safe. Monitoring."
+    }
+  },
+  {
+    "patient_id": "PAT_049",
+    "scenario": "MONITORING EDGE SITTING",
+    "input_summary": {
+      "HR": 70,
+      "Pose": "EdgeSitting",
+      "BedH": 47.7
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "MONITORING_EDGE_SITTING",
+      "confidence_score": 0.9,
+      "logic_chain": {
+        "primary_trigger": "Pose_EdgeSit",
+        "confirmatory_signal": "Bed_Height_Safe",
+        "context_modifier": "Weight_Stable"
+      },
+      "human_readable_message": "Optical confirms sitting position. Bed height is safe. Monitoring."
+    }
+  },
+  {
+    "patient_id": "PAT_050",
+    "scenario": "MONITORING EDGE SITTING",
+    "input_summary": {
+      "HR": 71,
+      "Pose": "EdgeSitting",
+      "BedH": 41.2
+    },
+    "ai_output": {
+      "timestamp": "22:56:52",
+      "decision_output": "MONITORING_EDGE_SITTING",
+      "confidence_score": 0.9,
+      "logic_chain": {
+        "primary_trigger": "Pose_EdgeSit",
+        "confirmatory_signal": "Bed_Height_Safe",
+        "context_modifier": "Weight_Stable"
+      },
+      "human_readable_message": "Optical confirms sitting position. Bed height is safe. Monitoring."
+    }
+  }
+]
